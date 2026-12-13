@@ -1,6 +1,8 @@
-# Diabetes risk prediction
+# Diabetes Risk Prediction
 
 A binary classification experiment using 768 observations, eight clinical predictors and a diabetes outcome. The original exploratory report is retained alongside a separate executable logistic regression benchmark.
+
+**Contents:** [Benchmark](#benchmark) · [Run](#run)
 
 ## Benchmark
 
